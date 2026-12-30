@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StayCove - Hotel Booking</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 30px;
+            color: #333;
+        }
+
+        /* Main Booking Container */
+        .container {
+            max-width: 1200px;
+            margin: 30px auto;
+            padding: 35px;
+            border: 2px solid #777;
+            border-radius: 25px;
+            background-color: white;
+        }
+
+        /* Heading */
+        h1 {
+            font-size: 28px;
+            letter-spacing: 2px;
+            margin-bottom: 65px;
+            color: #333;
+        }
+
+        h2 {
+            font-size: 23px;
+            font-weight: normal;
+            margin-bottom: 35px;
+        }
+
+        /* Form Layout */
+        .booking-form {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            column-gap: 100px;
+            row-gap: 25px;
+            padding: 0 30px;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+        }
+
+        label {
+            font-size: 19px;
+            margin-bottom: 10px;
+        }
+
+        input, select, textarea {
+            padding: 12px;
+            border: 2px solid #777;
+            border-radius: 5px;
+            font-size: 16px;
+            outline: none;
+            width: 100%;
+        }
+
+        input:focus, select:focus, textarea:focus {
+            border-color: #555;
+        }
+
+        input[type="date"] {
+            height: 48px;
+        }
+
+        select {
+            height: 48px;
+            background-color: white;
+        }
+
+        textarea {
+            height: 75px;
+            resize: vertical;
+        }
+
+        /* Buttons */
+        .buttons {
+            grid-column: 1 / 3;
+            display: flex;
+            gap: 25px;
+            margin-top: 15px;
+        }
+
+        button {
+            padding: 14px 28px;
+            font-size: 16px;
+            border: 2px solid #777;
+            border-radius: 10px;
+            background-color: white;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #eaeaea;
+        }
+
+        /* Responsive Layout */
+        @media (max-width: 700px) {
+            body {
+                padding: 10px;
+            }
+
+            .container {
+                padding: 20px;
+            }
+
+            .booking-form {
+                grid-template-columns: 1fr;
+                gap: 20px;
+                padding: 0;
+            }
+
+            .buttons {
+                grid-column: 1;
+            }
+
+            h1 {
+                font-size: 22px;
+                margin-bottom: 40px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>STAYCOVE | HOTEL BOOKING</h1>
+
+        <h2>RESERVE YOUR ROOM:</h2>
+
+        <form class="booking-form">
+
+            <!-- Full Name -->
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name"
+                       placeholder="Enter your name" required>
+            </div>
+
+            <!-- Email Address -->
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email"
+                       placeholder="Enter your email" required>
+            </div>
+
+            <!-- Check-in Date -->
+            <div class="form-group">
+                <label for="date">Check-in Date</label>
+                <input type="date" id="date" required>
+            </div>
+
+            <!-- Room Type -->
+            <div class="form-group">
+                <label for="room">Room Type</label>
+                <select id="room">
+                    <option value="">Select Room</option>
+                    <option>Deluxe Room</option>
+                    <option>Single Room</option>
+                    <option>Double Room</option>
+                    <option>Suite Room</option>
+                </select>
+            </div>
+
+            <!-- Number of Guests -->
+            <div class="form-group">
+                <label for="guests">Number of Guests</label>
+                <input type="number" id="guests"
+                       min="1" placeholder="Enter number of guests">
+            </div>
+
+            <!-- Special Requests -->
+            <div class="form-group">
+                <label for="requests">Special Requests</label>
+                <textarea id="requests"
+                    placeholder="Any special requirements?"></textarea>
+            </div>
+
+            <!-- Buttons -->
+            <div class="buttons">
+                <button type="submit">Book Room</button>
+                <button type="reset">Reset</button>
+            </div>
+
+        </form>
+
+    </div>
+    <p> Name : Sarthak Dubey , Admission number: 2026B15310002</p>
+
+</body>
+</html>
